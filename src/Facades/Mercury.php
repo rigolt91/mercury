@@ -1,6 +1,6 @@
 <?php
 
-namespace RcmStudio\Mercury\Facades;
+namespace Rigolt91\MercuryLaravel\Facades;
 
 use Illuminate\Support\Facades\Facade;
 

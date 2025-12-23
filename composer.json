@@ -1,11 +1,11 @@
 {
-    "name": "rcm-studio/mercury",
+    "name": "rigolt91/mercury-laravel",
     "description": "A Laravel package for integrating with Mercury API",
     "type": "library",
     "license": "MIT",
     "authors": [
         {
-            "name": "RcmStudio Carmenate Mayo",
+            "name": "Rigoberto Carmenate Mayo",
             "email": "rigolt91@gmail.com"
         }
     ],
@@ -20,21 +20,21 @@
     },
     "autoload": {
         "psr-4": {
-            "RcmStudio\\Mercury\\": "src/"
+            "Rigolt91\\MercuryLaravel\\": "src/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "RcmStudio\\Mercury\\Tests\\": "tests/"
+            "Rigolt91\\MercuryLaravel\\Tests\\": "tests/"
         }
     },
     "extra": {
         "laravel": {
             "providers": [
-                "RcmStudio\\Mercury\\MercuryServiceProvider"
+                "Rigolt91\\MercuryLaravel\\MercuryLaravelServiceProvider"
             ],
             "aliases": {
-                "Mercury": "RcmStudio\\Mercury\\Facades\\Mercury"
+                "Mercury": "Rigolt91\\MercuryLaravel\\Facades\\Mercury"
             }
         }
     },

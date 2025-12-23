@@ -1,10 +1,10 @@
 <?php
 
-namespace RcmStudio\Mercury;
+namespace Rigolt91\MercuryLaravel;
 
 use Illuminate\Support\ServiceProvider;
 
-class MercuryServiceProvider extends ServiceProvider
+class MercuryLaravelServiceProvider extends ServiceProvider
 {
     public function register()
     {

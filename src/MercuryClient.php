@@ -1,10 +1,10 @@
 <?php
 
-namespace RcmStudio\Mercury;
+namespace Rigolt91\MercuryLaravel;
 
 use Illuminate\Http\Client\Factory;
 use Illuminate\Http\Client\Response;
-use RcmStudio\Mercury\Exceptions\MercuryException;
+use Rigolt91\MercuryLaravel\Exceptions\MercuryException;
 
 class MercuryClient
 {

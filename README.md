@@ -5,7 +5,7 @@ Un paquete de Laravel para integrar con la API de Mercury.
 ## Instalación
 
 ```bash
-composer require rcm-studio/mercury
+composer require rigolt91/mercury-laravel
 ```
 
 ## Configuración
@@ -28,7 +28,7 @@ MERCURY_BASE_URL=https://api.mercury.com
 ### Usando el Facade
 
 ```php
-use RcmStudio\Mercury\Facades\Mercury;
+use Rigolt91\MercuryLaravel\Facades\Mercury;
 
 // Obtener todas las cuentas
 $accounts = Mercury::accounts()->all();
@@ -50,7 +50,7 @@ $transaction = Mercury::accounts()->createTransaction('account_id', [
 ### Usando inyección de dependencias
 
 ```php
-use RcmStudio\Mercury\MercuryClient;
+use Rigolt91\MercuryLaravel\MercuryClient;
 
 class YourController extends Controller
 {
@@ -97,7 +97,7 @@ class YourController extends Controller
 El paquete lanza excepciones cuando la API responde con errores:
 
 ```php
-use RcmStudio\Mercury\Exceptions\MercuryException;
+use Rigolt91\MercuryLaravel\Exceptions\MercuryException;
 
 try {
     $account = Mercury::accounts()->find('invalid_id');

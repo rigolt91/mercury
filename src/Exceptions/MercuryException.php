@@ -1,6 +1,6 @@
 <?php
 
-namespace RcmStudio\Mercury\Exceptions;
+namespace Rigolt91\MercuryLaravel\Exceptions;
 
 use Exception;
 

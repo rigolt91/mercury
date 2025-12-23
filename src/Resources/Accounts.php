@@ -1,8 +1,8 @@
 <?php
 
-namespace RcmStudio\Mercury\Resources;
+namespace Rigolt91\MercuryLaravel\Resources;
 
-use RcmStudio\Mercury\MercuryClient;
+use Rigolt91\MercuryLaravel\MercuryClient;
 
 class Accounts
 {

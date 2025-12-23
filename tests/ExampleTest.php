@@ -1,15 +1,15 @@
 <?php
 
-namespace RcmStudio\Mercury\Tests;
+namespace Rigolt91\MercuryLaravel\Tests;
 
 use Orchestra\Testbench\TestCase;
-use RcmStudio\Mercury\MercuryServiceProvider;
+use Rigolt91\MercuryLaravel\MercuryLaravelServiceProvider;
 
 class ExampleTest extends TestCase
 {
     protected function getPackageProviders($app)
     {
-        return [MercuryServiceProvider::class];
+        return [MercuryLaravelServiceProvider::class];
     }
 
     /** @test */
